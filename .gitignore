@@ -1,0 +1,3 @@
+venv/
+dataset/vehicles.csv
+.ipynb_checkpoints/
