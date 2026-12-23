@@ -21,7 +21,7 @@ The main question: **what drives the price of a used car?**
 ## Dataset
 
 | | |
-|---|---|
+| --- | --- |
 | **Name** | Used Cars Dataset (Craigslist Cars & Trucks) |
 | **Source** | [Kaggle](https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data) |
 | **Original size** | 295,451 rows x 41 columns (1.16 GB) |
@@ -47,7 +47,7 @@ Python 3, Jupyter Notebook, Pandas, NumPy, Matplotlib, Seaborn, Streamlit
 ## Data Cleaning Summary
 
 | Problem | Solution |
-|---|---|
+| --- | --- |
 | 4 columns more than 90% empty | Dropped |
 | 7 columns of unique links or IDs | Dropped |
 | Missing categories (condition, color, drive and others) | Filled with "Unknown" |
@@ -108,7 +108,7 @@ The dashboard (`app/app.py`) uses the 50,000-row cleaned sample and includes:
 pip install -r requirements.txt
 ```
 
-3. Open the analysis notebook:
+1. Open the analysis notebook:
 
 ```
 jupyter notebook
@@ -116,7 +116,7 @@ jupyter notebook
 
 Then open `notebook/Task_01_Data_Analysis.ipynb`. To rerun the full analysis, download `vehicles.csv` from Kaggle and place it in the `dataset` folder.
 
-4. Run the dashboard:
+1. Run the dashboard:
 
 ```
 streamlit run app/app.py
@@ -141,4 +141,4 @@ The full PDF report is in [`report/Task_01_Report.pdf`](report/Task_01_Report.pd
 
 ## Author
 
-**Bilal**
+**Bilal Khalid**
